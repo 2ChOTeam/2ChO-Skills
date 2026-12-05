@@ -1,4 +1,4 @@
 interface:
   display_name: "2ChO 初赛模拟题审题"
-  short_description: "复核化学依据、追查题末文献，判断设问能否入卷并生成中文反馈稿"
-  default_prompt: "请用 $2cho-exam-review 审核这份初赛模拟题初稿，核对题末文献，交付可离线阅读的 HTML 反馈稿。"
+  short_description: "先按初赛惯例作答，再对照答案和题末文献，给出入卷意见与改题建议"
+  default_prompt: "请用 $2cho-exam-review 先独立做这份初赛模拟题，再对答案、查题末文献，将影响作答、科学结论或给分的问题写入 HTML 反馈稿。"
